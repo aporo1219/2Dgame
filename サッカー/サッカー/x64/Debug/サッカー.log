@@ -1,0 +1,4 @@
+﻿  player.cpp
+C:\Users\GA2A\Desktop\ゲーム制作２D\サッカー\サッカー\player.cpp(18,20): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+C:\Users\GA2A\Desktop\ゲーム制作２D\サッカー\サッカー\player.cpp(18,13): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  サッカー.vcxproj -> C:\Users\GA2A\Desktop\ゲーム制作２D\サッカー\x64\Debug\サッカー.exe
